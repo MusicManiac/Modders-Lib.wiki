@@ -17,4 +17,4 @@ If mods make those on their own side, each mod would have it's own separate tier
 * None
 
 # Authors and contributors
-* https://github.com/MusicManiac (SteamID64: [76561198152820942](https://steamcommunity.com/profiles/76561198152820942)) 
+* [https://github.com/MusicManiac](@MusicManiac) (SteamID64: [76561198152820942](https://steamcommunity.com/profiles/76561198152820942)) 
