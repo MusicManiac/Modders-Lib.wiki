@@ -1,0 +1,9 @@
+Welcome to the Modders-Lib wiki!
+
+This is a framework/mod to simplify modmaking process by adding stuff that you might need to create yourself and hopefully make mods more compatible between themselves.
+
+List of frameworks/rpks added:
+
+* Higher_Level_Tomes_Framework.rpk
+* Additional_SharedModifiers_UnitProperties.rpk
+* SharedModifiers_NewTypes.rpk 
