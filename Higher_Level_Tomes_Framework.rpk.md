@@ -9,7 +9,7 @@ If mods make those on their own side, each mod would have it's own separate tier
 * Tome Group Tiers
   * `AoW Skill Grid: Group Tier` for tomes of tiers 6-10, for example, "Tome - Tier VIII" or "Tome - Tier X"
 * Tome Requisites
-  * `AoW Requisite` of type `Tech Research` for tomes of tiers 6-10, for example, "Tome - Tier VII Requisite" or "Tome - Tier X Requisite"
+  * `AoW Player Property: Token Giver` for tomes of tiers 6-10, following vanilla casting points unlock progression.
 * (Optional) Additional Operation Costs
   * Adds operation costs for tactical operations tiers 10-16. These are purely subjective and have 0 need to be synced between mods, but might come to use so you don't have to create your own costs for your higher-level spells.
 
