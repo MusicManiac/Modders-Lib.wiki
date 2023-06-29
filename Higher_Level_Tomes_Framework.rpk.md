@@ -13,9 +13,6 @@ If mods make those on their own side, each mod would have it's own separate tier
 * (Optional) Additional Operation Costs
   * Adds operation costs for tactical operations tiers 10-16. These are purely subjective and have 0 need to be synced between mods, but might come to use so you don't have to create your own costs for your higher-level spells.
 
-# List of planned features
-Casting points unlocks for tiers 6-9, as soon as token giver is fixed. If you want to bring more attention to this, feel free to bump this thread on forums: https://forum.paradoxplaza.com/forum/threads/aow-player-property-token-giver-is-broken.1583598/
-
 # List of modified base game RPKs
 * None
 
