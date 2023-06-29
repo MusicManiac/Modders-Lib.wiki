@@ -6,4 +6,4 @@ List of frameworks/rpks added:
 
 * [Higher_Level_Tomes_Framework.rpk](https://github.com/MusicManiac/Modders-Lib/wiki/Higher_Level_Tomes_Framework.rpk)
 * [Additional_SharedModifiers_UnitProperties.rpk](https://github.com/MusicManiac/Modders-Lib/wiki/Additional_SharedModifiers_UnitProperties.rpk)
-* SharedModifiers_NewTypes.rpk 
+* [SharedModifiers_NewTypes.rpk ]https://github.com/MusicManiac/Modders-Lib/wiki/SharedModifiers_NewTypes.rpk
