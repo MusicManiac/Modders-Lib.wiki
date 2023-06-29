@@ -8,5 +8,4 @@ Primarily, this allows specific, individual status effects to be dispelled and a
 * SharedModifiers_UnitProperties.rpk
 
 # Authors and contributors
-* https://github.com/MusicManiac (SteamID64: [76561198152820942](https://steamcommunity.com/profiles/76561198152820942)) 
 * https://github.com/timber-wolf404 (SteamID64: [76561197978157713](https://steamcommunity.com/id/Reaper99/)) 
